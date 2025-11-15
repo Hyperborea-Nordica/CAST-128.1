@@ -1,0 +1,39 @@
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.dll
+*.so
+*.dylib
+
+# Test files
+test.txt
+test.enc
+test_decrypted.txt
+secret.txt
+secret.enc
+secret_ecb.enc
+secret_quiet.enc
+decrypted.txt
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.vs/
+
+# IDE files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build directories
+build/
+bin/
+obj/
+Debug/
+Release/
+
